@@ -28,3 +28,11 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# Vercel & env
+.vercel
+.env*
+
+# Test outputs
+playwright-report/
+test-results/
